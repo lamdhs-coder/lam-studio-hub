@@ -1,5 +1,5 @@
 {
-  "studio": "Lam Studio Hub",
+  "studio": "SLama Studio",
   "updated": "2026-12-28",
   "apps": [
     {
@@ -10,7 +10,7 @@
       "status": "Đang hoạt động",
       "tagline": "Game đời sống Pixel Art ven biển — làm vườn, câu cá, sự nghiệp IT & học tiếng Anh tự nhiên.",
       "description": "Khám phá 9 khu vực thị trấn ven biển, trồng cây, câu cá kiểu Play Together, sắp xếp phòng ngủ, đua Top & đồng bộ Cloud Save qua Email giữa Web và Điện thoại.",
-      "url": "https://lamdhs-coder.github.io/lingo-valley-play/",
+      "url": "https://lingovalley.slamastudio.com/",
       "thumb": "./thumbs/lingo-valley.webp",
       "platforms": ["Web", "Mobile Web", "Windows"],
       "tags": ["Pixel Art", "Tiếng Anh", "Supabase Cloud", "Đua Top"]
