@@ -151,16 +151,19 @@
       const plat = (app.platforms || ["Web"]).join(" • ");
       return `
         <article class="card">
-          <div class="card-thumb">${thumb}</div>
+          <div class="card-thumb">
+            ${thumb}
+            <span class="card-cat-float">${esc(catLabel)}</span>
+          </div>
           <div class="card-body">
             <div class="badge-row">
-              <span class="chip chip-live">${esc(catLabel)}</span>
+              <span class="chip chip-live">${esc(app.status || "Đang hoạt động")}</span>
               <span class="chip">${esc(plat)}</span>
             </div>
             <h3 class="card-title">${esc(app.title)}</h3>
             <p class="card-desc">${esc(app.tagline || app.description || "")}</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="${esc(app.url)}" target="_blank" rel="noopener" data-open="${esc(app.id)}">Mở ngay ↗</a>
+              <a class="btn btn-primary" href="${esc(app.url)}" target="_blank" rel="noopener" data-open="${esc(app.id)}">Chơi / Mở ngay ↗</a>
               <button class="btn btn-secondary" type="button" data-copy="${esc(app.url)}" title="Sao chép đường dẫn">Link</button>
             </div>
           </div>

@@ -3,26 +3,31 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lam Studio Hub — Kho Game & Ứng Dụng</title>
-  <meta name="description" content="Cổng quản lý và chơi trực tiếp toàn bộ game và ứng dụng web siêu nhẹ, mượt mà trên PC & điện thoại." />
-  <meta name="theme-color" content="#0f172a" />
+  <title>Lam Studio — Kho Game & Ứng Dụng</title>
+  <meta name="description" content="Không gian tập hợp các game và ứng dụng web nhẹ, ấm áp và mượt mà trên PC & điện thoại." />
+  <meta name="theme-color" content="#faf6ef" />
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="brand">
-        <span class="brand-badge" aria-hidden="true">LS</span>
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </span>
         <div>
-          <h1 class="brand-title">Lam Studio Hub</h1>
-          <p class="brand-sub">Kho Game & Ứng dụng Web siêu nhẹ • Mở là chạy ngay</p>
+          <h1 class="brand-title">Lam Studio</h1>
+          <p class="brand-sub">Không gian Game & Ứng dụng Web • Nhẹ & Mượt</p>
         </div>
       </div>
       <div class="stats-pill" id="stats-pill">Đang tải...</div>
     </div>
   </header>
 
-  <main class="container">
+  <main class="container main-content">
     <section id="featured-section" class="featured" hidden></section>
 
     <section id="recent-section" class="recent-bar" hidden>
@@ -32,10 +37,11 @@
 
     <section class="controls" aria-label="Tìm kiếm và lọc dự án">
       <div class="search-wrap">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         <input
           id="search-input"
           type="search"
-          placeholder="Tìm game, ứng dụng, từ khóa..."
+          placeholder="Tìm tên game, ứng dụng, chủ đề..."
           autocomplete="off"
           aria-label="Tìm game hoặc ứng dụng"
         />
@@ -46,8 +52,8 @@
     <section id="apps-grid" class="grid" aria-live="polite"></section>
 
     <div id="empty-state" class="empty-state" hidden>
-      <p>Không tìm thấy dự án nào phù hợp với bộ lọc hiện tại.</p>
-      <button id="reset-filter-btn" class="btn btn-secondary" type="button">Xem tất cả</button>
+      <p>Chưa thấy dự án nào khớp với từ khóa này.</p>
+      <button id="reset-filter-btn" class="btn btn-secondary" type="button">Xem toàn bộ dự án</button>
     </div>
 
     <div id="load-more-wrap" class="load-more-wrap" hidden>
@@ -57,7 +63,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>Lam Studio Hub • Kiến trúc Micro-App độc lập (không tải nặng khi thêm nhiều dự án)</span>
+      <span>Lam Studio • Kiến trúc Micro-App độc lập (mỗi game chạy tách biệt, trang chủ luôn nhẹ)</span>
       <span id="hub-meta"></span>
     </div>
   </footer>
