@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lam Studio Hub — Kho Game & Ứng Dụng</title>
+  <meta name="description" content="Cổng quản lý và chơi trực tiếp toàn bộ game và ứng dụng web siêu nhẹ, mượt mà trên PC & điện thoại." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">LS</span>
+        <div>
+          <h1 class="brand-title">Lam Studio Hub</h1>
+          <p class="brand-sub">Kho Game & Ứng dụng Web siêu nhẹ • Mở là chạy ngay</p>
+        </div>
+      </div>
+      <div class="stats-pill" id="stats-pill">Đang tải...</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="featured-section" class="featured" hidden></section>
+
+    <section id="recent-section" class="recent-bar" hidden>
+      <span class="recent-label">Mở gần đây:</span>
+      <div id="recent-list" class="recent-list"></div>
+    </section>
+
+    <section class="controls" aria-label="Tìm kiếm và lọc dự án">
+      <div class="search-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Tìm game, ứng dụng, từ khóa..."
+          autocomplete="off"
+          aria-label="Tìm game hoặc ứng dụng"
+        />
+      </div>
+      <div id="category-tabs" class="tabs" role="tablist"></div>
+    </section>
+
+    <section id="apps-grid" class="grid" aria-live="polite"></section>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p>Không tìm thấy dự án nào phù hợp với bộ lọc hiện tại.</p>
+      <button id="reset-filter-btn" class="btn btn-secondary" type="button">Xem tất cả</button>
+    </div>
+
+    <div id="load-more-wrap" class="load-more-wrap" hidden>
+      <button id="load-more-btn" class="btn btn-secondary" type="button">Xem thêm dự án</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Lam Studio Hub • Kiến trúc Micro-App độc lập (không tải nặng khi thêm nhiều dự án)</span>
+      <span id="hub-meta"></span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
